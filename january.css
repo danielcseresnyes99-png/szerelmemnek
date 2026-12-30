@@ -1,0 +1,46 @@
+.h1{
+    font-size: 80px;
+    margin: 0px;
+}
+.h2{
+    margin: 0px;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+.p{
+    font-size: 20px;
+    color: aqua;
+    margin-top: 30px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+body{
+    background-image: url(ahjmar.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+.sotetites{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+    z-index: -1;
+}
+.t{
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.t th{
+    border: 2px solid red;
+    border-collapse: collapse;
+    font-size: 40px;
+    color: blueviolet;
+}
+.t td{
+    font-size: 30px;
+    border: 2px solid red;
+    border-collapse: collapse;
+    color: aqua;
+}

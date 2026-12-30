@@ -1,0 +1,23 @@
+h1{
+    font-size: 100px;
+    font-style: italic;
+    margin-top: 0%;
+    text-align: center;
+}
+p{
+    font-size: 35px;
+}
+a{
+    font-size: 40px;
+}
+img{
+    width: 600px;
+    height: 350px;
+    display: block;
+    margin: auto;
+}
+body{
+    background-image: url("sziv.jpg");
+    background-size: auto;
+
+}

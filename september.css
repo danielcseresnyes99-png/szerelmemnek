@@ -1,0 +1,33 @@
+body{
+    background-image: url(marc1.jpg);
+    background-repeat: no-repeat;
+    background-size: 1600px;
+    background-position-x: center;
+    background-position-y: -900px;
+}
+.h1{
+    font-size: 80px;
+    margin: 0px;
+}
+.h2{
+    margin: 0px;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+.p{
+    font-size: 30px;
+    color: black;
+    margin-top: 30px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.img{
+    display: flex;
+    gap: 130px;
+}
+.img img{
+    width: 200px;
+    height: 200px;
+    margin-left: 60px;
+    margin-right: 60px;
+}

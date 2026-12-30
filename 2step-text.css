@@ -1,0 +1,17 @@
+p{
+    margin-top: 70px;
+    font-size: 35px;
+
+}
+body{
+    background-image: url(sziv.jpg);
+    background-size: auto;
+}
+.linkek{
+    font-size: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 130px;
+}
